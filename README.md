@@ -1,236 +1,112 @@
-# 👋 Hey, I'm Bhupesh Munda
+# Bhupesh Munda
 
-### 💻 Full-Stack Developer | MERN Stack | AI/ML Enthusiast | Problem Solver
+**Software Developer · MERN Stack · Computer Vision**
+B.Tech Electrical Engineering, NIT Jamshedpur (2027)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bhupesh%20Munda-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/bhupesh-munda-1a42772a8/)
+[![Email](https://img.shields.io/badge/Email-bhupesh122004munda%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:bhupesh122004munda@gmail.com)
+
+---
+
+## About
+
+I am a final-year engineering student focused on software development. I build full-stack web
+applications, real-time systems and computer-vision projects, and I practise data structures and
+algorithms regularly. I learn new technologies by building with them.
+
+- Building full-stack applications with the MERN stack
+- Working on real-time communication (WebRTC, Socket.IO)
+- Experience with computer vision in Python (YOLOv8, U-Net, OpenCV)
+- Currently learning: Generative AI APIs and system design
+- Seeking a software engineering role where I can contribute to real products and grow with a team
+
+---
+
+## Tech Stack
+
+| Area | Technologies |
+|---|---|
+| Languages | C++, Python, JavaScript, SQL |
+| Frontend | React, Redux Toolkit, Tailwind CSS, Material UI, HTML, CSS |
+| Backend | Node.js, Express.js, REST APIs, JWT authentication, Socket.IO, WebRTC |
+| Databases | MongoDB (Mongoose), MySQL |
+| ML / CV | YOLOv8, U-Net, OpenCV, XGBoost |
+| Tools | Git, GitHub, Docker, Postman, Vercel, Render |
+| Core CS | Data Structures & Algorithms, Operating Systems, DBMS, OOP |
+
+---
+
+## Projects
+
+### Surgical Risk Prediction: Pupil Contraction Monitoring
+Computer-vision pipeline that tracks pupil diameter in cataract-surgery videos and flags
+contraction events for risk assessment.
+- YOLOv8 detection (93% mAP@50) on a 100k+ frame annotated dataset
+- U-Net segmentation with ellipse fitting and Kalman / Savitzky–Golay smoothing
+- Per-procedure risk scoring with XGBoost
+
+`Python` `YOLOv8` `U-Net` `OpenCV` `XGBoost`
+[Source Code](https://github.com/Z2Akhil/PupilContractionDetection)
+
+### Video-Chat: Real-Time WebRTC Application
+Responsive web app for real-time 1-to-1 video calls.
+- Peer-to-peer audio/video with WebRTC
+- Socket.IO signaling server for SDP and ICE exchange, with room-based calls
+- JWT authentication, protected routes, camera/microphone permission handling
+
+`React` `Node.js` `Express` `MongoDB` `Socket.IO` `WebRTC`
+[Source Code](https://github.com/bhupeshmunda/YOUR-REPO) · [Live Demo](https://YOUR-DEMO-LINK)
+
+### CozyCorner: Accommodation Platform
+Full-stack listing platform inspired by Airbnb.
+- User authentication and authorization with JWT and protected routes
+- Create and manage listings, with comments and user interaction
+- Image uploads with Cloudinary
+
+`React` `Node.js` `Express` `MongoDB` `Mongoose` `JWT` `Cloudinary`
+[Source Code](https://github.com/bhupeshmunda/YOUR-REPO) · [Live Demo](https://YOUR-DEMO-LINK)
+
+### E-Commerce Platform
+Full-stack shopping application with customer and admin panels.
+- Product management, order placement and order-status tracking
+- JWT authentication, protected APIs, PayPal payment integration
+- State management with Redux Toolkit / RTK Query
+
+`React` `Node.js` `Express` `MongoDB` `Redux Toolkit` `PayPal`
+[Source Code](https://github.com/bhupeshmunda/YOUR-REPO) · [Live Demo](https://YOUR-DEMO-LINK)
+
+---
+
+## Problem Solving
+
+I practise data structures and algorithms regularly in C++: trees, graphs, dynamic programming,
+recursion and backtracking, binary search, sliding window, heaps and greedy algorithms.
+<!-- TODO: add real numbers if you have them, e.g. "300+ problems solved on LeetCode" with the profile link -->
+
+---
+
+## Education
+
+**National Institute of Technology, Jamshedpur**
+B.Tech, Electrical Engineering · 2023 – 2027 · CGPA 6.94
+
+---
+
+## Leadership
+
+- Event Head, Electrical Engineering Society (EES), NIT Jamshedpur
+- Co-ordinator, OJASS'25 (Technical Fest) and URJA'25 (Sports Fest)
+- Core Member, Organising Team, All India Inter-NIT Tournament 2025
+
+---
+
+## Contact
+
+- LinkedIn: [Bhupesh Munda](https://www.linkedin.com/in/bhupesh-munda-1a42772a8/)
+- Email: bhupesh122004munda@gmail.com
+
+<!-- Optional: add GitHub stats back below if his activity looks strong
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+Full-Stack+Applications+%F0%9F%9A%80;Exploring+AI+%26+Generative+AI+%F0%9F%A4%96;Solving+DSA+Problems+%F0%9F%A7%A0;Learning+Something+New+Every+Day+%F0%9F%94%A5" />
+  <img src="https://github-readme-stats.vercel.app/api?username=bhupeshmunda&show_icons=true&theme=default&hide_border=true" height="150"/>
 </p>
-
----
-
-## 🧑‍💻 About Me
-
-I'm a **Software Development enthusiast** who enjoys building applications, solving challenging problems, and learning new technologies by actually using them.
-
-I believe the best way to learn a technology is to **build something with it**.
-
-* 🔭 Currently building **Full-Stack & AI-powered applications**
-* 🌱 Exploring **Generative AI, AI Agents & System Design**
-* 💻 Strong interest in **MERN Stack & Backend Development**
-* 🧠 Practicing **Data Structures & Algorithms**
-* 🤖 Exploring **Computer Vision & Machine Learning**
-* 🚀 Love solving real-world problems using technology
-* 🎯 Looking for opportunities to **learn, contribute and grow as a Software Engineer**
-
----
-
-## ⚡ Tech Stack
-
-### 💻 Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,js,python,html,css" />
-</p>
-
-### 🌐 Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,redux,tailwind,vite" />
-</p>
-
-### ⚙️ Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-* REST APIs
-* Authentication & Authorization
-* JWT
-* Cookies & Sessions
-* Passport.js
-* Middleware
-* API Security & Rate Limiting
-
-### 🗄️ Databases & Storage
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
-
-* MongoDB
-* Mongoose
-* MySQL
-* Cloudinary
-
-### 🤖 AI / ML
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,pytorch" />
-</p>
-
-* Generative AI
-* AI APIs / LLMs
-* AI Agents
-* Computer Vision
-* YOLO
-* Image Processing
-* Deep Learning
-
-### 🛠️ Tools & DevOps
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,vercel" />
-</p>
-
-* Git & GitHub
-* Docker
-* REST APIs
-* Postman
-* Vercel
-* Render
-* GitHub API / Octokit
-
----
-
-# 🚀 Featured Projects
-
-## 🏡 CozyCorner — Full-Stack Accommodation Platform
-
-A full-stack web application inspired by platforms like Airbnb.
-
-### ✨ Features
-
-* 🔐 User Authentication & Authorization
-* 🏠 Create and manage listings
-* 💬 Comments & user interaction
-* 🖼️ Image upload with Cloudinary
-* 🔑 JWT-based authentication
-* 🛡️ Protected routes
-* 🌐 Full-stack deployment
-
-**Tech:** `React` `Node.js` `Express` `MongoDB` `Mongoose` `JWT` `Cloudinary`
-
----
-
-## 🛒 E-Commerce Platform
-
-A full-stack e-commerce application focused on building a complete shopping experience.
-
-### ✨ Features
-
-* 🛍️ Product management
-* 👤 User authentication
-* 🛒 Shopping functionality
-* 🔐 Protected APIs
-* ⚡ Redux Toolkit / RTK Query
-* 🌐 REST API architecture
-
-**Tech:** `React` `Node.js` `Express` `MongoDB` `Redux Toolkit`
-
----
-
-# 🧠 Problem Solving
-
-I enjoy solving problems and improving my understanding of algorithms and data structures.
-
-### Currently working with:
-
-* 🌳 Binary Trees & BST
-* 🔗 Linked Lists
-* 🔄 Recursion & Backtracking
-* 🔍 Binary Search
-* 📊 Arrays & Hashing
-* 🪟 Sliding Window
-* 👉 Two Pointers
-* 📈 Greedy Algorithms
-* 🗺️ Graph Algorithms
-* 🧮 Dynamic Programming
-* ⚡ Heaps & Priority Queues
-
-```text
-Problem → Understand → Approach → Code → Optimize → Learn
-```
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhupeshmunda&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhupeshmunda&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
----
-
-# 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=bhupeshmunda&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-# 📈 My Developer Journey
-
-```text
-Learning
-   ↓
-Building
-   ↓
-Breaking Things
-   ↓
-Debugging
-   ↓
-Understanding
-   ↓
-Improving
-   ↓
-Building Better 🚀
-```
-
-> **I don't want to just learn technologies — I want to use them to solve problems.**
-
----
-
-# 🎯 What I'm Looking For
-
-I'm looking for an opportunity where I can:
-
-* 🚀 Work on real-world software problems
-* 🧠 Learn new technologies
-* 💻 Improve my development skills
-* 🤝 Work with experienced developers
-* 🔧 Build scalable and useful applications
-* 📚 Continuously grow as a Software Engineer
-
----
-
-# 🤝 Let's Connect
-
-<p align="center">
-
-<a href="https://github.com/bhupeshmunda">
-<img src="https://img.shields.io/badge/GitHub-bhupeshmunda-181717?style=for-the-badge&logo=github"/>
-</a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/bhupesh-munda-1a42772a8/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-
-### 💙 Thanks for visiting my profile!
-
-**⭐ Feel free to explore my repositories and projects.**
-
-</p>
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=bhupeshmunda&style=for-the-badge&color=blue" />
-</p>
-
+-->
